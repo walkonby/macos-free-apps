@@ -2,7 +2,7 @@
 
 我Mac上在用的免费应用，按用途分领域。每款写明它是干什么的、好在哪里、去哪下载。
 
-共25款，覆盖11个领域。更新于2026-12-29。
+共27款，覆盖12个领域。更新于2026-12-29。
 
 ## 邮件通信
 
@@ -50,6 +50,13 @@
 |---|---|---|---|
 | 豆包输入法 | 字节跳动出品，免费；语音输入是强项：方言、中英混输、专业术语、嘈杂环境与轻声都认得，macOS上按住Fn开口就说；智能文字整理把口语草稿直接理成文；大模型打字支持智能联想、长句补全、随打随纠；超级互传可跨端复制粘贴；云同步态度直接，不像微信输入法那样扭扭捏捏，从一开始就是纯云端同步；愿意拿所谓隐私换爽感的话，它给得最痛快；Mac与iPhone都有，苹果全家桶用户用着最顺 | [官网](https://shurufa.doubao.com/pc) | — |
 
+
+## 开发工具
+
+| 应用 | 推荐理由 | 获取 | 对标商业应用 |
+|---|---|---|---|
+| [Pake](https://github.com/tw93/Pake) | 重点推荐；Mole同一作者出品：一条命令把任意网页（没有原生App的H5也行）打包成轻量桌面App，Rust+Tauri内核，安装包通常不到10MB；支持常驻菜单栏（--show-system-tray）；公司纯手机端的业务报表pin成App随时翻，几乎等同原生体验；命令行版免费开源，另有桌面App版（$15买断）更好上手 | `brew install pake` | WebCatalog / Coherence（付费） |
+
 ## 文件与传输
 
 | 应用 | 推荐理由 | 获取 | 对标商业应用 |
@@ -61,6 +68,7 @@
 
 | 应用 | 推荐理由 | 获取 | 对标商业应用 |
 |---|---|---|---|
+| [Mole](https://github.com/tw93/Mole) | 重点推荐；开源免费的终端清理工具，持续迭代：深度清理缓存、日志与残留，卸载App连LaunchAgents、偏好设置、残留文件一起清，磁盘分析、系统维护、实时监控都在一个命令里，等于把CleanMyMac、AppCleaner、DaisyDisk、iStat Menus的活合在一处；同一开发者另做了打包好的Mac App版（$19买断，功能更多），喜欢可去mole.fit支持 | `brew install mole` | CleanMyMac / AppCleaner / DaisyDisk |
 | [Thaw](https://github.com/thaw-app/Thaw) | 重点推荐：核心是持续迭代，3.1.0-beta已适配macOS 27；菜单栏图标管理，隐藏、分组、悬停展开都支持；免费 | [GitHub Releases](https://github.com/thaw-app/Thaw/releases) | Bartender |
 | [Status Trio](https://github.com/lingyired/status-trio) | 设计灵感来自iPhone Duo，把Wi-Fi、电池、音量等状态合成一个图标；陆续加入CPU、内存、网速等监控实例（最多20个），功能多到略显臃肿，但每一项都能按需关闭 | [GitHub Releases](https://github.com/lingyired/status-trio/releases) | iStat Menus |
 | [WhatPulse](https://whatpulse.org) | 统计键盘、鼠标等操作的使用情况；热力图做得好，能看到使用时长；愿意付费还有更多统计结果 | [官网](https://whatpulse.org) | — |
