@@ -24,7 +24,6 @@
 
 | 应用 | 推荐理由 | 获取 | 对标商业应用 |
 |---|---|---|---|
-| [微信读书](https://weread.qq.com) | 微信读书桌面客户端，书库与阅读进度同步 | [官网](https://weread.qq.com) | Kindle |
 | [NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) | 老牌RSS阅读器，本地优先，支持Feedly等同步 | [GitHub Releases](https://github.com/Ranchero-Software/NetNewsWire/releases) | Feedly / Reeder |
 | [Obsidian](https://obsidian.md) | 本地Markdown知识库，双链、图谱、插件生态齐全 | [官网](https://obsidian.md) | Notion / Bear |
 
@@ -42,13 +41,14 @@
 | [HapiGo](https://www.hapigo.com) | 应用启动与文件搜索一体的效率启动器 | [官网](https://www.hapigo.com) | Alfred / Raycast |
 | [OpenClip](https://github.com/ganeshmshetty/openclip) | 选中文本弹出动作面板，可接自定义脚本与AI动作 | [GitHub Releases](https://github.com/ganeshmshetty/openclip/releases) | PopClip |
 | [FlickPill](https://github.com/yeelone/FlickPill) | 悬浮胶囊切换窗口 | [GitHub Releases](https://github.com/yeelone/FlickPill/releases) | Contexts（付费） |
+| [iClip](https://github.com/fanaruto/iClip) | 剪贴板历史管理：纯原生Swift，0ms零失焦直贴、截图相册与OCR、本地加密 | [GitHub Releases](https://github.com/fanaruto/iClip/releases) | Paste（订阅） |
+| [Lokii](https://github.com/huangy7/lokii) | Rust+AppKit原生文件搜索，键入即出结果 | [GitHub Releases](https://github.com/huangy7/lokii/releases) | Everything / Find Any File |
 
 ## 文件与传输
 
 | 应用 | 推荐理由 | 获取 | 对标商业应用 |
 |---|---|---|---|
 | [LocalSend](https://github.com/localsend/localsend) | 跨平台局域网互传，Mac/Windows/Android/iOS互通，无需登录 | [GitHub Releases](https://github.com/localsend/localsend/releases) | AirDrop（仅限苹果设备） |
-| [Lokii](https://github.com/huangy7/lokii) | Rust+AppKit原生文件搜索，键入即出结果 | [GitHub Releases](https://github.com/huangy7/lokii/releases) | Everything / Find Any File |
 | [Keka](https://github.com/aonez/Keka) | 7Z、ZIP、RAR、TAR、ISO等全格式压缩解压，支持加密与分卷 | [GitHub Releases](https://github.com/aonez/Keka/releases) | WinRAR / BetterZip |
 
 ## 系统工具
@@ -69,7 +69,7 @@
 
 | 应用 | 推荐理由 | 获取 | 对标商业应用 |
 |---|---|---|---|
-| [logioptionsplus](https://www.logitech.com/software/logi-options-plus.html) | 罗技键鼠按键、手势、DPI配置 | [官网](https://www.logitech.com/software/logi-options-plus.html) | — |
+| [logioptionsplus](https://www.logitech.com/software/logi-options-plus.html) | 罗技官方原版驱动：按键、手势、DPI配置，官方版本就是好 | [官网](https://www.logitech.com/software/logi-options-plus.html) | — |
 
 ## 网络与远程
 
