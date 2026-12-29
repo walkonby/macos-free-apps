@@ -17,7 +17,7 @@
 |---|---|---|---|
 | [IINA](https://github.com/iina/iina) | 用了多年的经典播放器，近年重新活跃维护；原生Swift，几乎什么格式都能播；字幕、画中画齐全 | [GitHub Releases](https://github.com/iina/iina/releases) | Infuse / Movist Pro |
 | [OKVideoMac](https://github.com/yaolin-dev/OKVideoMac) | 相当于Mac上的OK影视+TVBox；Apple Silicon原生IPTV/点播播放器，支持Xtream、M3U/XMLTV与TVBox源 | [GitHub Releases](https://github.com/yaolin-dev/OKVideoMac/releases) | iPlayTV等付费IPTV播放器 |
-| [ShortDramaBox](https://github.com/kiroswu/hongguo-shortdramabox) | 短剧电脑版，聚合红果、喜番等短剧源；免安装、免登录、无广告 | [GitHub Releases](https://github.com/kiroswu/hongguo-shortdramabox/releases) | 红果短剧等手机端短剧App |
+| [ShortDramaBox](https://github.com/kiroswu/hongguo-shortdramabox) | 非官方短剧电脑版，聚合红果、喜番等短剧源；免安装、免登录、无广告 | [GitHub Releases](https://github.com/kiroswu/hongguo-shortdramabox/releases) | 红果短剧等手机端短剧App |
 | [LyricsNow](https://lyricsnow.top) | 同步歌词与音乐控制，支持Apple Music、Spotify；悬浮歌词可跨App显示 | [官网](https://lyricsnow.top) | — |
 
 ## 阅读与笔记
