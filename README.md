@@ -2,7 +2,7 @@
 
 我Mac上在用的免费应用，按用途分领域。每款写明它是干什么的、好在哪里、去哪下载。
 
-共24款，覆盖10个领域。更新于2026-12-29。
+共25款，覆盖11个领域。更新于2026-12-29。
 
 ## 邮件通信
 
@@ -31,7 +31,7 @@
 
 | 应用 | 推荐理由 | 获取 | 对标商业应用 |
 |---|---|---|---|
-| [DeepSeek Harness](https://www.deepseek.com/harness/) | 插件化AI Agent桌面端，一切皆插件，可按需拼装自己的工作流 | [官网](https://www.deepseek.com/harness/) | Claude Desktop / Cursor |
+| [DeepSeek Harness](https://www.deepseek.com/harness/) | 插件化AI Agent桌面端（开发者预览，迭代快）：一切皆插件，可按需拼装自己的工作流 | [官网](https://www.deepseek.com/harness/) | Claude Desktop / Cursor |
 | [WorkBuddy](https://www.workbuddy.cn) | 腾讯云代码助手推出的AI Agent办公工具，自主规划并交付多模态复杂任务，支持多Agents并行 | [官网](https://www.workbuddy.cn) | ChatGPT / Claude Desktop |
 
 ## 效率工具
@@ -43,6 +43,12 @@
 | [FlickPill](https://github.com/yeelone/FlickPill) | 窗口管理+悬浮胶囊：点顶部看所有窗口的大卡片，点底部跳回上一个；贴在Dock旁，不用改变现有习惯；作者响应快，周末写的千字需求规划次日全部落地；目前beta期间免费 | [GitHub Releases](https://github.com/yeelone/FlickPill/releases) | Contexts（付费） |
 | [OpenClip](https://github.com/ganeshmshetty/openclip) | PopClip的开源替代，免费；选中文本弹出动作面板，可接自定义脚本与AI动作 | [GitHub Releases](https://github.com/ganeshmshetty/openclip/releases) | PopClip |
 | [Lokii](https://github.com/huangy7/lokii) | 轻量文件检索，目标对标Windows上的Everything，持续迭代；比HapiGo轻快，能否替代还在体验；唯一缺点：快捷键录入不支持双击Command或Option | [GitHub Releases](https://github.com/huangy7/lokii/releases) | Everything / Find Any File |
+
+## 输入法
+
+| 应用 | 推荐理由 | 获取 | 对标商业应用 |
+|---|---|---|---|
+| 豆包输入法 | 字节跳动出品，免费；语音输入是强项：方言、中英混输、专业术语、嘈杂环境与轻声都认得，macOS上按住Fn开口就说；智能文字整理把口语草稿直接理成文；大模型打字支持智能联想、长句补全、随打随纠；超级互传可跨端复制粘贴；Mac与iPhone都有，苹果全家桶用户用着最顺 | [官网](https://shurufa.doubao.com/pc) | — |
 
 ## 文件与传输
 
