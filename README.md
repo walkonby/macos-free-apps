@@ -2,7 +2,7 @@
 
 我Mac上在用的免费应用，按用途分领域。每款写明它是干什么的、好在哪里、去哪下载。
 
-共27款，覆盖12个领域。更新于2026-12-29。
+共28款，覆盖12个领域。更新于2026-12-29。
 
 ## 邮件通信
 
@@ -33,6 +33,7 @@
 |---|---|---|---|
 | [DeepSeek Harness](https://www.deepseek.com/harness/) | 插件化AI Agent桌面端（开发者预览，迭代快）：一切皆插件，可按需拼装自己的工作流 | [官网](https://www.deepseek.com/harness/) | Claude Desktop / Cursor |
 | [WorkBuddy](https://www.workbuddy.cn) | 腾讯云代码助手推出的AI Agent办公工具，自主规划并交付多模态复杂任务，支持多Agents并行 | [官网](https://www.workbuddy.cn) | ChatGPT / Claude Desktop |
+| [Token Monitor](https://github.com/Javis603/token-monitor) | 用AI工具的人都该装：实时统计Claude、Codex、Cursor等59+款AI工具的token用量、费用与额度；交互是很多App的典范——刘海面板（无刘海屏切成胶囊）、屏幕边缘侧栏、菜单栏、悬浮气泡、原生小组件都有；本地优先，数据留在本机，跨设备同步可自选 | [GitHub Releases](https://github.com/Javis603/token-monitor/releases) | — |
 
 ## 效率工具
 
