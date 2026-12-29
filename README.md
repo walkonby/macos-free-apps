@@ -8,8 +8,8 @@
 
 | 应用 | 推荐理由 | 获取 | 对标商业应用 |
 |---|---|---|---|
-| [MailX](https://github.com/GuqierMcl/MailX) | 国产开发者，中文交互友好；AI能力支持自定义API；通讯录本地维护，企业邮箱拉不到系统联系人时，能从往来邮件自动识别联系人并一键保存；邮件规则好设，可按单一来源直接聚合；能识别邮件里的待办。相比Foxmail，多了不少自动化 | [GitHub Releases](https://github.com/GuqierMcl/MailX/releases) | Spark / Airmail |
-| [AppDuo](https://github.com/tamia6/AppDuo) | 微信双开的最佳场景；微信每次升级（含内测版）都支持，一键升级后直接打开；独立图标、名称与数据目录，多账号互不干扰 | [GitHub Releases](https://github.com/tamia6/AppDuo/releases) | 应用分身/多开类付费工具 |
+| [MailX](https://github.com/GuqierMcl/MailX) | 国产开发者，中文界面与中文文档齐全；AI支持接自定义接口（OpenAI兼容服务、自定义模型）；通讯录在本地维护，不依赖系统通讯录，可从往来邮件里识别并保存联系人；收信规则好设，可按单一来源自动聚合；能高亮识别邮件里的日期与待办。相比Foxmail，多了不少自动化 | [GitHub Releases](https://github.com/GuqierMcl/MailX/releases) | Spark / Airmail |
+| [AppDuo](https://github.com/tamia6/AppDuo) | 微信双开的最佳场景；启动时自动比对原应用版本，微信升级后一键升级分身，数据与配置保留；独立图标、名称与数据目录，多账号互不干扰 | [GitHub Releases](https://github.com/tamia6/AppDuo/releases) | 应用分身/多开类付费工具 |
 
 ## 影音娱乐
 
@@ -32,15 +32,15 @@
 | 应用 | 推荐理由 | 获取 | 对标商业应用 |
 |---|---|---|---|
 | [DeepSeek Harness](https://www.deepseek.com/harness/) | 插件化AI Agent桌面端，一切皆插件，可按需拼装自己的工作流 | [官网](https://www.deepseek.com/harness/) | Claude Desktop / Cursor |
-| [WorkBuddy](https://www.workbuddy.cn) | 腾讯AI助手桌面端，日常问答、写作与任务处理 | [官网](https://www.workbuddy.cn) | ChatGPT / Claude Desktop |
+| [WorkBuddy](https://www.workbuddy.cn) | 腾讯云代码助手推出的AI Agent办公工具，自主规划并交付多模态复杂任务，支持多Agents并行 | [官网](https://www.workbuddy.cn) | ChatGPT / Claude Desktop |
 
 ## 效率工具
 
 | 应用 | 推荐理由 | 获取 | 对标商业应用 |
 |---|---|---|---|
-| [HapiGo](https://www.hapigo.com) | 用了三五年的效率启动器，完全本土化，是Alfred、Raycast非常强的竞争对手与替代；功能集成度高：启动应用、本地搜索之外，截图、OCR识图、翻译都很强；Plist读取完整，中文缩写命中好；Command+E、Command+1/2/3等快捷键组合可快速启动；界面设计与交互都值得推荐；最近维护节奏放缓了 | [官网](https://www.hapigo.com) | Alfred / Raycast |
+| [HapiGo](https://www.hapigo.com) | 用了三五年的效率启动器，完全本土化，是Alfred、Raycast非常强的竞争对手与替代；功能集成度高：启动应用、本地搜索之外，截图、OCR识图、聚合翻译、剪贴板、Snippet都齐；本地搜索对Plist读取完整，支持拼音搜索中文；支持数字快捷键、双击修饰键等快捷操作；界面设计与交互都值得推荐；最近维护节奏放缓了 | [官网](https://www.hapigo.com) | Alfred / Raycast |
 | [iClip](https://github.com/fanaruto/iClip) | 简洁的剪贴板历史面板，竖向排列顺手，不用在底部横条里左右滑；截图后的OCR识别、本地加密、算式计算都做得细；纯原生Swift，免费无订阅 | [GitHub Releases](https://github.com/fanaruto/iClip/releases) | Paste（订阅） |
-| [FlickPill](https://github.com/yeelone/FlickPill) | 窗口管理+悬浮胶囊：点顶部看所有窗口的大卡片，点底部跳回上一个；贴在Dock旁，不用改变现有习惯；作者响应快，周末写的千字需求规划次日全部落地 | [GitHub Releases](https://github.com/yeelone/FlickPill/releases) | Contexts（付费） |
+| [FlickPill](https://github.com/yeelone/FlickPill) | 窗口管理+悬浮胶囊：点顶部看所有窗口的大卡片，点底部跳回上一个；贴在Dock旁，不用改变现有习惯；作者响应快，周末写的千字需求规划次日全部落地；目前beta期间免费 | [GitHub Releases](https://github.com/yeelone/FlickPill/releases) | Contexts（付费） |
 | [OpenClip](https://github.com/ganeshmshetty/openclip) | PopClip的开源替代，免费；选中文本弹出动作面板，可接自定义脚本与AI动作 | [GitHub Releases](https://github.com/ganeshmshetty/openclip/releases) | PopClip |
 | [Lokii](https://github.com/huangy7/lokii) | 轻量文件检索，目标对标Windows上的Everything，持续迭代；比HapiGo轻快，能否替代还在体验；唯一缺点：快捷键录入不支持双击Command或Option | [GitHub Releases](https://github.com/huangy7/lokii/releases) | Everything / Find Any File |
 
@@ -55,15 +55,15 @@
 
 | 应用 | 推荐理由 | 获取 | 对标商业应用 |
 |---|---|---|---|
-| [Thaw](https://github.com/thaw-app/Thaw) | 重点推荐：核心是持续迭代，对macOS 26/27的适配跟得很紧；菜单栏图标管理，隐藏、分组、悬停展开都支持；免费 | [GitHub Releases](https://github.com/thaw-app/Thaw/releases) | Bartender |
-| [Status Trio](https://github.com/lingyired/status-trio) | 设计灵感来自iPhone Duo，把Wi-Fi、电池、音量等状态合成一个图标；不断把iStat Menus这类老牌监控项集成进来，功能多到略显臃肿，但每一项都能按需关闭 | [GitHub Releases](https://github.com/lingyired/status-trio/releases) | iStat Menus |
+| [Thaw](https://github.com/thaw-app/Thaw) | 重点推荐：核心是持续迭代，3.1.0-beta已适配macOS 27；菜单栏图标管理，隐藏、分组、悬停展开都支持；免费 | [GitHub Releases](https://github.com/thaw-app/Thaw/releases) | Bartender |
+| [Status Trio](https://github.com/lingyired/status-trio) | 设计灵感来自iPhone Duo，把Wi-Fi、电池、音量等状态合成一个图标；陆续加入CPU、内存、网速等监控实例（最多20个），功能多到略显臃肿，但每一项都能按需关闭 | [GitHub Releases](https://github.com/lingyired/status-trio/releases) | iStat Menus |
 | [WhatPulse](https://whatpulse.org) | 统计键盘、鼠标等操作的使用情况；热力图做得好，能看到使用时长；愿意付费还有更多统计结果 | [官网](https://whatpulse.org) | — |
 
 ## 桌面美化
 
 | 应用 | 推荐理由 | 获取 | 对标商业应用 |
 |---|---|---|---|
-| [Irvue](https://apps.apple.com/cn/app/irvue/id1039633667) | 免费，支持Unsplash高清壁纸自动更换；免费版3个频道可组合成bundle，做多分类切换（具体玩法问AI即可）；菜单栏常驻。小提示：绑定自己的Unsplash应用时填的是Access ID与Secret ID，不是App ID与Secret Key | [App Store](https://apps.apple.com/cn/app/irvue/id1039633667) | — |
+| [Irvue](https://apps.apple.com/cn/app/irvue/id1039633667) | 免费，Unsplash高清壁纸自动更换；免费可订阅3个频道/关键词，组合起来做多分类轮换（更多频道走订阅）；菜单栏常驻。小提示：绑定自己的Unsplash应用时，填的是Unsplash后台的Access Key与Secret Key，不是App ID | [App Store](https://apps.apple.com/cn/app/irvue/id1039633667) | — |
 
 ## 外设管理
 
