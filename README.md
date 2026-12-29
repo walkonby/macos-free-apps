@@ -38,7 +38,7 @@
 
 | 应用 | 推荐理由 | 获取 | 对标商业应用 |
 |---|---|---|---|
-| [HapiGo](https://www.hapigo.com) | 效率启动器：启动应用、本地文件搜索之外，截图、OCR识图、翻译都很强；本地搜索对Plist读取完整，中文缩写命中好；Command+E、Command+1/2/3等快捷键组合可快速启动。近期维护节奏放缓 | [官网](https://www.hapigo.com) | Alfred / Raycast |
+| [HapiGo](https://www.hapigo.com) | 用了三五年的效率启动器，完全本土化，是Alfred、Raycast非常强的竞争对手与替代；功能集成度高：启动应用、本地搜索之外，截图、OCR识图、翻译都很强；Plist读取完整，中文缩写命中好；Command+E、Command+1/2/3等快捷键组合可快速启动；界面设计与交互都值得推荐；最近维护节奏放缓了 | [官网](https://www.hapigo.com) | Alfred / Raycast |
 | [iClip](https://github.com/fanaruto/iClip) | 简洁的剪贴板历史面板，竖向排列顺手，不用在底部横条里左右滑；截图后的OCR识别、本地加密、算式计算都做得细；纯原生Swift，免费无订阅 | [GitHub Releases](https://github.com/fanaruto/iClip/releases) | Paste（订阅） |
 | [FlickPill](https://github.com/yeelone/FlickPill) | 窗口管理+悬浮胶囊：点顶部看所有窗口的大卡片，点底部跳回上一个；贴在Dock旁，不用改变现有习惯；作者响应快，周末写的千字需求规划次日全部落地 | [GitHub Releases](https://github.com/yeelone/FlickPill/releases) | Contexts（付费） |
 | [OpenClip](https://github.com/ganeshmshetty/openclip) | PopClip的开源替代，免费；选中文本弹出动作面板，可接自定义脚本与AI动作 | [GitHub Releases](https://github.com/ganeshmshetty/openclip/releases) | PopClip |
