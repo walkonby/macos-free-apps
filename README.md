@@ -41,7 +41,7 @@
 |---|---|---|---|
 | [HapiGo](https://www.hapigo.com) | 用了三五年的效率启动器，完全本土化，是Alfred、Raycast非常强的竞争对手与替代；功能集成度高：启动应用、本地搜索之外，截图、OCR识图、聚合翻译、剪贴板、Snippet都齐；本地搜索对Plist读取完整，支持拼音搜索中文；支持数字快捷键、双击修饰键等快捷操作；界面设计与交互都值得推荐；最近维护节奏放缓了 | [官网](https://www.hapigo.com) | Alfred / Raycast |
 | [iClip](https://github.com/fanaruto/iClip) | 简洁的剪贴板历史面板，竖向排列顺手，不用在底部横条里左右滑；截图后的OCR识别、本地加密、算式计算都做得细；纯原生Swift，免费无订阅 | [GitHub Releases](https://github.com/fanaruto/iClip/releases) | Paste（订阅） |
-| [FlickPill](https://github.com/yeelone/FlickPill) | 窗口管理+悬浮胶囊：点顶部看所有窗口的大卡片，点底部跳回上一个；贴在Dock旁，不用改变现有习惯；作者响应快，周末写的千字需求规划次日全部落地；目前beta期间免费 | [GitHub Releases](https://github.com/yeelone/FlickPill/releases) | Contexts（付费） |
+| [FlickPill](https://github.com/yeelone/FlickPill) | 窗口管理+悬浮胶囊：点顶部看所有窗口的大卡片，点底部跳回上一个；支持一键完全隐藏原生Dock（默认关闭，退出自动恢复），再配上丰富的全局、窗口组、窗口快捷键与⌘⌥⌃⇧双击，整个屏幕一下子大了很多，键盘原生党会很爽；贴在Dock旁，不用改变现有习惯；作者响应快，周末写的千字需求规划次日落地，一键隐藏Dock就是被采纳的需求之一；目前免费全功能开放至2027-03-31 | [GitHub Releases](https://github.com/yeelone/FlickPill/releases) | Contexts（付费） |
 | [OpenClip](https://github.com/ganeshmshetty/openclip) | PopClip的开源替代，免费；选中文本弹出动作面板，可接自定义脚本与AI动作 | [GitHub Releases](https://github.com/ganeshmshetty/openclip/releases) | PopClip |
 | [Lokii](https://github.com/huangy7/lokii) | 轻量文件检索，目标对标Windows上的Everything，持续迭代；比HapiGo轻快，能否替代还在体验；唯一缺点：快捷键录入不支持双击Command或Option | [GitHub Releases](https://github.com/huangy7/lokii/releases) | Everything / Find Any File |
 
